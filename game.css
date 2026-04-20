@@ -1,0 +1,106 @@
+body{
+    background-color: rgba(3, 3, 81, 0.804);
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+}
+
+/* heading */
+.heading{
+    color: rgba(67, 236, 5, 0.596);
+    text-align: center;
+    width: fit-content;
+    border-radius: 10px;
+    padding: 0.6rem 1.2rem;
+    margin: 1.5rem auto;
+    box-shadow: 0 0 10px rgb(9, 9, 9);
+}
+
+/* choices */
+.choices {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    flex-wrap: wrap;
+    margin-top: 2rem;
+}
+
+.choice img {
+    width: 7rem;
+    height: 7rem;
+    border-radius: 50%;
+    border: solid 2px black;
+    box-shadow: 0 0 10px;
+}
+
+.choice:hover{
+    box-shadow: 0 0 10px black;
+}
+
+/* names */
+.name{
+    display: flex;
+    justify-content: center;
+    gap: 4rem;
+    margin-top: 0.5rem;
+    font-size: 1.5rem;
+    font-weight: 900;
+}
+
+.name1{ color: rgba(217, 220, 7, 0.952); }
+.name2{ color: white; }
+.name3{ color: cyan; }
+
+.name1:hover,
+.name2:hover,
+.name3:hover{
+    color: black;
+}
+
+/* score section */
+.user, .comp{
+    font-size: 1.8rem;
+    color: white;
+    font-weight: 900;
+    text-align: center;
+}
+
+.score-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+    margin-top: 0rem;
+}
+
+/* vertical line */
+.vline {
+    width: 2px;
+    height: 4rem;
+    background-color: white;
+    box-shadow: 0 0 10px cyan;
+}
+
+/* display box */
+.display2{
+    font-size: 1.3rem;
+    margin: auto;
+    color: #049829fd;
+    font-weight:900;
+    height: 3.5rem;
+    width: 14rem;
+    box-shadow: 0 0 10px rgb(9, 9, 9);
+    text-align: center;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: auto;
+    
+    margin-top: 1vh;
+
+}
+
+#display:hover{
+    opacity: 0.5;
+}
